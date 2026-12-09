@@ -1,6 +1,12 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
+## [0.9.6] - 2026-12-09
+
+### Fixes
+
+- update datasets to address CVE-2026-66007
+
 ## [0.9.5] - 2026-11-10
 
 ### Fixes
