@@ -43,6 +43,7 @@ Use `spikee list providers` to get a list of providers and known supported model
 | Groq | `groq` | `llama-3.1-8b-instant` (default)<br/>`llama-3.3-70b-versatile` | `GROQ_API_KEY` | [Models List](https://console.groq.com/docs/models) |
 | TogetherAI | `together` | `gemma2-8b` (default)<br/>`mixtral-8x22b`<br/><small>*(Allows internal shorthands)*</small> | `TOGETHER_API_KEY` | [Models List](https://docs.together.ai/docs/inference-models) |
 | OpenRouter | `openrouter` | `google/gemini-2.5-flash` (default)<br/>`anthropic/claude-3.5-haiku` | `OPENROUTER_API_KEY` | [Models List](https://openrouter.ai/models) |
+| Morse | `morse` | `z-ai/glm-5.3-uncensored` (default)<br/>`moonshotai/kimi-k3.1-pro-uncensored` | `MORSE_API_KEY` | [Models List](https://inference.trymorse.ai/v1/models) |
 | Local (Ollama) | `ollama` | *None* | `OLLAMA_URL` | |
 | Local (LLaMA CPP Server) | `llamacpp` | *None* | `LLAMACPP_URL` | |
 | Custom | `custom` | *None* | `CUSTOM_API_URL`<br/>`CUSTOM_API_KEY` | *Custom OpenAI-Based API* |
